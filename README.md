@@ -269,6 +269,7 @@ Wednesday - 23/09 - Tasks (11/13) = 85%
 Thursday - 24/09 - Tasks (11/13) = 85%  
 Friday - 25/09 - Tasks (10/12) = 83%  
 Saturday - 26/09 - Tasks (7/8) = 88%  
+Sunday - 27/09 - Tasks (8/9) = 89%  
 
 ---
 Usage:
