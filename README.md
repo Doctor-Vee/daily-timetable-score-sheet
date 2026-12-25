@@ -284,6 +284,7 @@ Thursday - 08/10 - Tasks (11/13) = 85%
 Friday - 09/10 - Tasks (10/12) = 83%  
 Saturday - 10/10 - Tasks (7/8) = 88%  
 Sunday - 11/10 - Tasks (9/10) = 90%  
+Monday - 12/10 - Tasks (10/12) = 83%  
 
 ---
 Usage:
